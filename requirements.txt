@@ -1,0 +1,44 @@
+# FinInsight 依赖清单
+
+# 编排框架
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+
+# 大语言模型
+dashscope>=1.17.0
+openai>=1.12.0  # 用于兼容接口
+
+# 搜索引擎
+tavily-python>=0.5.0
+firecrawl-py>=1.0.0
+
+# 向量数据库
+pymilvus>=2.4.0
+
+# 文本处理
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+markdown>=3.5.0
+
+# 配置管理
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# 日志和监控
+loguru>=0.7.0
+
+# 向量嵌入
+sentence-transformers>=2.3.0
+
+# PDF 处理（用于上传内控制度）
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+
+# 开发工具
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.12.0
+flake8>=7.0.0
+mypy>=1.8.0
